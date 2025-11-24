@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrays</title>
+</head>
+<body>
+    <center><u><h1>Arrays in Javascript</h1></u></center>
+    <h2>Food:</h2>
+    <h3 id="Food_on_the_menu"></h3>
+    <h2>Deserts:</h2>
+    <h3 id="Desert"></h3>
+
+
+
+    <Script>
+        var Food = [
+            "Pasta",
+            "Pizza",
+            "Burger",
+            "Lasania",
+            "French fries",
+            "Fried chicken",
+            "Tacos",
+            "Ice cream",
+            "Brownies"
+        ]
+        document.getElementById("Food_on_the_menu").innerHTML = Food.join("______")
+        Food.shift()
+        Food.shift()
+        Food.shift()
+        Food.shift()
+        Food.shift()
+        Food.shift()
+        Food.shift()
+        document.getElementById("Desert").innerHTML = Food.join("___")
+    </Script>
+</body>
+</html>
